@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/lightning_rod",
+  "textures": {
+    "texture": "thaumaturge_hacks:block/rift_rod_thaumium",
+    "particle": "thaumaturge:item/plate_thaumium"
+  }
+}

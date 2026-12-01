@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "thaumaturge_hacks:block/rift_rod_thaumium",
+      "x": 180
+    },
+    "facing=east": {
+      "model": "thaumaturge_hacks:block/rift_rod_thaumium",
+      "x": 90,
+      "y": 90
+    },
+    "facing=north": {
+      "model": "thaumaturge_hacks:block/rift_rod_thaumium",
+      "x": 90
+    },
+    "facing=south": {
+      "model": "thaumaturge_hacks:block/rift_rod_thaumium",
+      "x": 90,
+      "y": 180
+    },
+    "facing=up": {
+      "model": "thaumaturge_hacks:block/rift_rod_thaumium"
+    },
+    "facing=west": {
+      "model": "thaumaturge_hacks:block/rift_rod_thaumium",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

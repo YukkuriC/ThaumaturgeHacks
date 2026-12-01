@@ -4,6 +4,8 @@
   "package": "io.yukkuric.thaumaturge_hacks.mixin",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
+    "RiftSpawnerMixin",
+    "RiftSegmentSweepMixin"
   ],
   "client": [
   ],
