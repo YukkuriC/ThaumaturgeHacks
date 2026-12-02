@@ -38,6 +38,6 @@ public class THBlocks {
                 .noOcclusion();
     }
 
-    public static final DeferredBlock<RiftRodBlock> RIFT_ROD_THAUMIUM = build("rift_rod_thaumium", () -> new RiftRodBlock(rodProperties(), 1));
-    public static final DeferredBlock<RiftRodBlock> RIFT_ROD_VOID = build("rift_rod_void", () -> new RiftRodBlock(rodProperties(), 2));
+    public static final DeferredBlock<RiftRodBlock> RIFT_ROD_THAUMIUM = build("rift_rod_thaumium", () -> new RiftRodBlock(rodProperties(), 2));
+    public static final DeferredBlock<RiftRodBlock> RIFT_ROD_VOID = build("rift_rod_void", () -> new RiftRodBlock(rodProperties(), 3));
 }
