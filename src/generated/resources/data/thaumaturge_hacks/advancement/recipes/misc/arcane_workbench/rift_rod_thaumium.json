@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_ingot_thaumium": {
+      "conditions": {
+        "items": [
+          {
+            "items": "thaumaturge:ingot_thaumium"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "thaumaturge_hacks:arcane_workbench/rift_rod_thaumium"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_ingot_thaumium"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "thaumaturge_hacks:arcane_workbench/rift_rod_thaumium"
+    ]
+  }
+}
