@@ -20,11 +20,6 @@ public final class FurnaceHackCapabilities {
             TTBlocks.ADVANCED_ALCHEMICAL_FURNACE_ADVANCED_CONSTRUCT_PLACEHOLDER.get(),
             TTBlocks.ADVANCED_ALCHEMICAL_FURNACE_ALEMBIC_PLACEHOLDER.get()
     };
-    private static final Block[] ITEM_HANDLER_PARTS = {
-            TTBlocks.ADVANCED_ALCHEMICAL_FURNACE_CONSTRUCT_PLACEHOLDER.get(),
-            TTBlocks.ADVANCED_ALCHEMICAL_FURNACE_ADVANCED_CONSTRUCT_PLACEHOLDER.get(),
-            TTBlocks.ADVANCED_ALCHEMICAL_FURNACE_ALEMBIC_PLACEHOLDER.get()
-    };
 
     private FurnaceHackCapabilities() {
     }
@@ -42,7 +37,7 @@ public final class FurnaceHackCapabilities {
         event.registerBlock(
                 Capabilities.ItemHandler.BLOCK,
                 (level, pos, state, blockEntity, side) -> itemHandlerAt(level, pos),
-                ITEM_HANDLER_PARTS);
+                STRUCTURE_PARTS);
         event.registerBlock(
                 Capabilities.EnergyStorage.BLOCK,
                 (level, pos, state, blockEntity, side) -> energyStorageAt(level, pos),
