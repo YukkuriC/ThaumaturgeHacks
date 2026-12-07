@@ -5,6 +5,9 @@
     "compatibilityLevel": "JAVA_21",
     "mixins": [
         "MixinAdvancedAlchemicalFurnace",
+        "tece.MixinAssemblerCraftJob",
+        "tece.MixinAssemblerVisSource",
+        "tece.MixinBlockArcaneWorkbenchCharger",
         "MixinBlockDetailsComponentProvider",
         "RiftSegmentSweepMixin",
         "RiftSpawnerMixin"
