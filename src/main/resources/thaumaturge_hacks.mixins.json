@@ -6,15 +6,11 @@
     "mixins": [
         "MixinAdvancedAlchemicalFurnace",
         "MixinItemSanitySoap",
-        "tece.MixinAssemblerCraftJob",
-        "tece.MixinAssemblerVisSource",
-        "tece.MixinBlockArcaneWorkbenchCharger",
         "MixinBlockDetailsComponentProvider",
         "RiftSegmentSweepMixin",
         "RiftSpawnerMixin"
     ],
     "client": [
-        "tece.MixinArcaneAssemblerTooltip"
     ],
     "injectors": {
         "defaultRequire": 1
